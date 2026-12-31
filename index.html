@@ -367,7 +367,7 @@
       const pointY=mapTop+mapOrigin[1]+(svgOffsetY+point.y*mapScale-mapOrigin[1])*zoom;
       const contentRight=document.querySelector(".content").getBoundingClientRect().right;
       const targetX=mobile?window.innerWidth*.92:Math.min(window.innerWidth-75,Math.max(contentRight+70,window.innerWidth*.82));
-      const targetY=mobile?Math.max(210,Math.min(window.innerHeight*.5,300)):window.innerHeight*.52;
+      const targetY=mobile?Math.max(235,Math.min(window.innerHeight*.55,320)):window.innerHeight*.62;
       world.style.setProperty("--camera-pan",`${targetX-pointX}px`);
       world.style.setProperty("--camera-y",`${targetY-pointY}px`);
     };
