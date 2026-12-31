@@ -40,6 +40,8 @@
     .isometric-world{position:fixed;z-index:0;inset:0;overflow:hidden;pointer-events:none;background:radial-gradient(ellipse at 79% 48%,rgba(255,255,255,.72) 0%,rgba(249,246,240,0) 58%)}.dark .isometric-world{background:radial-gradient(ellipse at 79% 48%,rgba(81,70,53,.28) 0%,transparent 60%)}.map-canvas{position:absolute;right:-1vw;top:50%;width:min(78vw,1080px);height:min(88vh,830px);overflow:visible;transform:translate(var(--camera-pan,0px),-50%);transition:transform 1.25s cubic-bezier(.2,.72,.2,1);filter:saturate(.88)}.map-ground{fill:#f4eee4;stroke:#e9dfd1;stroke-width:1.5}.route-shadow{fill:none;stroke:#f6c59e;stroke-width:11;stroke-linecap:round;stroke-linejoin:round;opacity:.34}.route-line{fill:none;stroke:#f97316;stroke-width:3;stroke-linecap:round;stroke-dasharray:2 11;animation:path-dash 14s linear infinite}@keyframes path-dash{to{stroke-dashoffset:-130}}.room-side{fill:#eee4d6}.room-side-dark{fill:#e2d5c4}.room-floor{fill:#fffdf9;stroke:#e9e0d4;stroke-width:1.5}.room-wall{fill:#f6f0e7}.room-wall-alt{fill:#ebe2d5}.room-top{fill:url(#roomTop);stroke:#e9dfd1;stroke-width:1}.window{fill:#f4bd82;stroke:#fffaf2;stroke-width:2}.desk{fill:#f9ad69}.desk-front,.screen-front,.journal-page-alt{fill:#dc7c36}.desk-side,.screen-side,.journal-page{fill:#ef984f}.screen{fill:#45413c}.screen-front,.screen-side{fill:#34312d}.book{fill:#f19a54}.book.second{fill:#e8bd71}.book.third{fill:#d77d45}.board{fill:#fff8e9;stroke:#e2d5c4;stroke-width:2}.board-line{fill:none;stroke:#f97316;stroke-width:2;stroke-linecap:round}.journal{fill:#fffaf0;stroke:#eadfce;stroke-width:2}.pen{fill:#f97316}.room-dot{fill:#fff;stroke:#f97316;stroke-width:2}.room-number{font:700 9px "DM Sans",sans-serif;fill:#f97316}.map-caption{font:700 10px "DM Sans",sans-serif;letter-spacing:2px;fill:#9d8870;opacity:.8}.map-sparkles{stroke:#f97316;stroke-width:2;fill:#f97316;opacity:.45}
     .room{transition:opacity .35s ease,filter .35s ease}.isometric-world.has-active-room .room:not(.active){opacity:.48;filter:saturate(.55)}.room.active{filter:drop-shadow(0 8px 13px rgba(249,115,22,.2))}.room.active .room-floor{stroke:#f97316;stroke-width:2.5}.room.active .room-top{stroke:#f6b17c;stroke-width:1.6}.room.active .room-dot{fill:#f97316;stroke:#fff;stroke-width:2.5}.room.active .room-number{fill:#fff}
     .room-label-bg{fill:#f97316;opacity:0;transition:opacity .25s ease}.room-label.active .room-label-bg{opacity:1}.room-label-text{font:700 10px "DM Sans",sans-serif;letter-spacing:2px;fill:#9d8870;opacity:.8;transition:fill .25s ease,opacity .25s ease}.isometric-world.has-active-room .room-label:not(.active) .room-label-text{opacity:.42}.room-label.active .room-label-text{fill:#fff;opacity:1}
+    .plant-shadow{fill:#786b58;opacity:.14}.plant-stem{fill:none;stroke:#74866e;stroke-width:2.5;stroke-linecap:round}.sage-leaf{fill:#8ba88e}.sage-leaf-light{fill:#a3b18a}.plant-pot{fill:#cf9474}.plant-pot-rim{fill:#ead5bd;stroke:#bd8666;stroke-width:.8}.bookshelf-top{fill:#d9c8b0}.bookshelf-side{fill:#b9a58c}.bookshelf-back{fill:#eee4d5;stroke:#aa9172;stroke-width:1}.bookshelf-edge{fill:none;stroke:#aa9172;stroke-width:1.4;stroke-linejoin:round}.bookshelf-shelf{fill:none;stroke:#aa9172;stroke-width:1.7;stroke-linecap:round}.book-spine-cream{fill:#eee3cf}.book-spine-brown{fill:#ba9c7d}.book-spine-gray{fill:#a6aaa2}.book-spine-orange{fill:#d98a57}
+    body.dark .plant-shadow{fill:#000;opacity:.22}body.dark .plant-stem{stroke:#8da284}body.dark .sage-leaf{fill:#718c74}body.dark .sage-leaf-light{fill:#8c9b70}body.dark .plant-pot{fill:#a86f55}body.dark .plant-pot-rim{fill:#c3a78a;stroke:#9e7058}body.dark .bookshelf-top{fill:#b19d80}body.dark .bookshelf-side{fill:#8e7a61}body.dark .bookshelf-back{fill:#d0c0a9;stroke:#87745e}body.dark .bookshelf-edge,body.dark .bookshelf-shelf{stroke:#87745e}
     .room-runner{transform-box:view-box;transform-origin:0 0;transition:transform .7s cubic-bezier(.22,1,.36,1);filter:drop-shadow(0 7px 5px rgba(81,49,20,.13));pointer-events:none}.runner-sprite{transform-box:view-box}.room-runner .runner-leg{fill:none;stroke:#46372d;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;transform-box:fill-box;transform-origin:top center}.room-runner.is-walking .runner-sprite{animation:runner-bob .28s ease-in-out infinite alternate}.room-runner.is-walking .leg-left{animation:leg-left .28s ease-in-out infinite alternate}.room-runner.is-walking .leg-right{animation:leg-right .28s ease-in-out infinite alternate-reverse}@keyframes runner-bob{to{translate:0 -3px}}@keyframes leg-left{to{rotate:18deg}}@keyframes leg-right{to{rotate:-18deg}}
     .mobile-nav{position:fixed;z-index:46;left:50%;bottom:16px;transform:translateX(-50%);width:min(980px,calc(100% - 56px));height:69px;padding:8px 14px 5px;display:flex;align-items:center;justify-content:space-around;gap:5px;border:1px solid rgba(238,233,225,.92);border-radius:999px;background:rgba(255,255,255,.94);box-shadow:0 15px 40px rgba(57,43,24,.13);backdrop-filter:blur(18px)}.dark .mobile-nav{background:rgba(34,33,30,.96);border-color:var(--line)}.step-track{position:absolute;top:-1px;left:7%;right:7%;height:3px;border-radius:0 0 4px 4px;background:var(--line);overflow:hidden}.step-track span{display:block;height:100%;width:0;background:var(--blue);border-radius:inherit;transition:width .65s cubic-bezier(.2,.72,.2,1)}.mobile-nav button{position:relative;z-index:1;flex:1;height:100%;display:flex;align-items:center;justify-content:center;gap:7px;border:0;border-radius:999px;background:transparent;color:var(--muted);font-size:11px;white-space:nowrap;transition:background .2s,color .2s}.mobile-nav button:hover{background:var(--surface2);color:var(--text)}.mobile-nav button.active{color:var(--blue);font-weight:700}.step-number{font:700 10px Manrope,sans-serif;color:#b1a99e}.mobile-nav button.active .step-number{color:var(--blue)}.step-label{font-weight:600}
     @media(max-width:1000px){.content{left:24px;width:min(640px,62vw);padding:24px}.map-canvas{width:82vw;right:-7vw}.topbar{width:calc(100% - 34px);padding-left:19px}.topbar-context{margin-left:18px}.date-pill{display:none!important}}
@@ -85,38 +87,91 @@
           <linearGradient id="roomTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffefa"/><stop offset="1" stop-color="#f0e9dd"/></linearGradient>
           <linearGradient id="roomWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eadfce"/><stop offset="1" stop-color="#dacbb7"/></linearGradient>
           <filter id="roomShadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="13" stdDeviation="11" flood-color="#604b32" flood-opacity=".12"/></filter>
+          <g id="sageTree">
+            <ellipse class="plant-shadow" cx="22" cy="38" rx="20" ry="5"/>
+            <path class="plant-stem" d="M22 35V20M22 27 14 19M22 25 30 17"/>
+            <ellipse class="sage-leaf" cx="12" cy="17" rx="10" ry="8" transform="rotate(-24 12 17)"/>
+            <ellipse class="sage-leaf-light" cx="22" cy="10" rx="11" ry="9"/>
+            <ellipse class="sage-leaf" cx="32" cy="17" rx="10" ry="8" transform="rotate(22 32 17)"/>
+            <ellipse class="sage-leaf-light" cx="21" cy="22" rx="10" ry="7"/>
+          </g>
+          <g id="sageShrub">
+            <ellipse class="plant-shadow" cx="20" cy="29" rx="20" ry="5"/>
+            <ellipse class="sage-leaf" cx="10" cy="21" rx="11" ry="8"/>
+            <ellipse class="sage-leaf-light" cx="21" cy="17" rx="12" ry="10"/>
+            <ellipse class="sage-leaf" cx="31" cy="22" rx="10" ry="8"/>
+          </g>
+          <g id="pottedPlant">
+            <ellipse class="plant-shadow" cx="20" cy="34" rx="13" ry="4"/>
+            <path class="plant-stem" d="M20 24V11M20 19 13 13M20 17 27 10"/>
+            <ellipse class="sage-leaf" cx="12" cy="12" rx="7" ry="5" transform="rotate(-30 12 12)"/>
+            <ellipse class="sage-leaf-light" cx="20" cy="7" rx="7" ry="6"/>
+            <ellipse class="sage-leaf" cx="28" cy="12" rx="7" ry="5" transform="rotate(28 28 12)"/>
+            <path class="plant-pot" d="M11 22 29 22 26 33Q20 36 14 33Z"/>
+            <ellipse class="plant-pot-rim" cx="20" cy="22" rx="9" ry="4"/>
+          </g>
+          <g id="miniBookshelf">
+            <path class="bookshelf-top" d="M0 9 18 0 26 4 8 13Z"/>
+            <path class="bookshelf-side" d="M0 9 8 13 8 36 0 32Z"/>
+            <path class="bookshelf-back" d="M8 13 26 4 26 27 8 36Z"/>
+            <path class="book-spine-cream" d="M9 15 12 13.5 12 21 9 22.5Z"/>
+            <path class="book-spine-orange" d="M13 13 16 11.5 16 19 13 20.5Z"/>
+            <path class="book-spine-gray" d="M17 11 20 9.5 20 17 17 18.5Z"/>
+            <path class="book-spine-brown" d="M21 9 24 7.5 24 15 21 16.5Z"/>
+            <path class="book-spine-gray" d="M10 24 13 22.5 13 29 10 30.5Z"/>
+            <path class="book-spine-cream" d="M16 21 19 19.5 19 26 16 27.5Z"/>
+            <path class="book-spine-orange" d="M21 18.5 24 17 24 23.5 21 25Z"/>
+            <path class="bookshelf-shelf" d="M8 23 26 14M8 30 26 21"/>
+            <path class="bookshelf-edge" d="M0 9 8 13 26 4M8 13V36M26 4V27M0 32 8 36 26 27"/>
+          </g>
         </defs>
         <path class="map-ground" d="M512 42 970 292 514 546 55 295Z"/>
+        <g aria-hidden="true">
+          <use href="#sageTree" transform="translate(270 190) scale(.8)"/>
+          <use href="#sageTree" transform="translate(378 414) scale(.72)"/>
+          <use href="#sageTree" transform="translate(894 258) scale(.78)"/>
+          <use href="#sageTree" transform="translate(342 335) scale(.58)"/>
+          <use href="#sageShrub" transform="translate(303 284) scale(.72)"/>
+          <use href="#sageShrub" transform="translate(430 260) scale(.64)"/>
+        </g>
         <path class="route-shadow" d="M570 151 C630 177 679 241 744 286 S655 390 563 424 S660 515 739 548 S830 496 850 426"/>
         <path class="route-line" d="M570 151 C630 177 679 241 744 286 S655 390 563 424 S660 515 739 548 S830 496 850 426"/>
         <g class="room" data-room="dashboard" transform="translate(485 78)" filter="url(#roomShadow)">
           <path class="room-side" d="M0 65 84 108 84 132 0 89Z"/><path class="room-side-dark" d="M84 108 169 65 169 89 84 132Z"/><path class="room-floor" d="M84 20 169 65 84 108 0 65Z"/>
           <path class="room-wall" d="M34 59 34 15 83 -10 83 64Z"/><path class="room-top" d="M34 15 83 -10 131 15 82 40Z"/><path class="room-wall-alt" d="M83 -10 131 15 131 57 83 82Z"/>
+          <use href="#miniBookshelf" transform="translate(35 5)"/>
           <path class="window" d="M96 6 118 18 118 37 96 25Z"/><path class="desk" d="M48 54 75 40 104 55 77 70Z"/><path class="desk-front" d="M48 54 48 67 77 83 77 70Z"/><path class="desk-side" d="M77 70 104 55 104 68 77 83Z"/>
+          <use href="#pottedPlant" transform="translate(125 40)"/>
           <circle class="room-dot" cx="84" cy="106" r="13"/><text class="room-number" x="84" y="110" text-anchor="middle">01</text>
         </g>
         <g class="room" data-room="trades" transform="translate(660 213)" filter="url(#roomShadow)">
           <path class="room-side" d="M0 65 84 108 84 132 0 89Z"/><path class="room-side-dark" d="M84 108 169 65 169 89 84 132Z"/><path class="room-floor" d="M84 20 169 65 84 108 0 65Z"/>
           <path class="room-wall" d="M34 59 34 15 83 -10 83 64Z"/><path class="room-top" d="M34 15 83 -10 131 15 82 40Z"/><path class="room-wall-alt" d="M83 -10 131 15 131 57 83 82Z"/>
           <path class="window" d="M96 6 118 18 118 37 96 25Z"/><path class="screen" d="M49 44 71 33 91 44 69 55Z"/><path class="screen-front" d="M49 44 49 58 69 69 69 55Z"/><path class="screen-side" d="M69 55 91 44 91 58 69 69Z"/>
+          <use href="#pottedPlant" transform="translate(125 40)"/>
           <circle class="room-dot" cx="84" cy="106" r="13"/><text class="room-number" x="84" y="110" text-anchor="middle">02</text>
         </g>
         <g class="room" data-room="progress" transform="translate(478 350)" filter="url(#roomShadow)">
           <path class="room-side" d="M0 65 84 108 84 132 0 89Z"/><path class="room-side-dark" d="M84 108 169 65 169 89 84 132Z"/><path class="room-floor" d="M84 20 169 65 84 108 0 65Z"/>
           <path class="room-wall" d="M34 59 34 15 83 -10 83 64Z"/><path class="room-top" d="M34 15 83 -10 131 15 82 40Z"/><path class="room-wall-alt" d="M83 -10 131 15 131 57 83 82Z"/>
+          <use href="#miniBookshelf" transform="translate(35 5)"/>
           <path class="window" d="M96 6 118 18 118 37 96 25Z"/><path class="book" d="M47 54 61 46 61 65 47 73Z"/><path class="book second" d="M64 63 77 56 77 74 64 81Z"/><path class="book third" d="M81 54 96 46 96 64 81 72Z"/>
+          <use href="#pottedPlant" transform="translate(125 40)"/>
           <circle class="room-dot" cx="84" cy="106" r="13"/><text class="room-number" x="84" y="110" text-anchor="middle">03</text>
         </g>
         <g class="room" data-room="tasks" transform="translate(655 477)" filter="url(#roomShadow)">
           <path class="room-side" d="M0 65 84 108 84 132 0 89Z"/><path class="room-side-dark" d="M84 108 169 65 169 89 84 132Z"/><path class="room-floor" d="M84 20 169 65 84 108 0 65Z"/>
           <path class="room-wall" d="M34 59 34 15 83 -10 83 64Z"/><path class="room-top" d="M34 15 83 -10 131 15 82 40Z"/><path class="room-wall-alt" d="M83 -10 131 15 131 57 83 82Z"/>
+          <use href="#miniBookshelf" transform="translate(18 5)"/>
           <path class="window" d="M96 6 118 18 118 37 96 25Z"/><path class="board" d="M46 41 78 24 108 40 76 57Z"/><path class="board-line" d="M58 42 76 33M69 48 91 36M77 52 98 41"/>
+          <use href="#pottedPlant" transform="translate(125 40)"/>
           <circle class="room-dot" cx="84" cy="106" r="13"/><text class="room-number" x="84" y="110" text-anchor="middle">04</text>
         </g>
         <g class="room" data-room="notes" transform="translate(768 353)" filter="url(#roomShadow)">
           <path class="room-side" d="M0 65 84 108 84 132 0 89Z"/><path class="room-side-dark" d="M84 108 169 65 169 89 84 132Z"/><path class="room-floor" d="M84 20 169 65 84 108 0 65Z"/>
           <path class="room-wall" d="M34 59 34 15 83 -10 83 64Z"/><path class="room-top" d="M34 15 83 -10 131 15 82 40Z"/><path class="room-wall-alt" d="M83 -10 131 15 131 57 83 82Z"/>
           <path class="window" d="M96 6 118 18 118 37 96 25Z"/><path class="journal" d="M49 46 75 32 102 46 76 60Z"/><path class="journal-page" d="M76 60 102 46 102 63 76 77Z"/><path class="journal-page-alt" d="M49 46 76 60 76 77 49 63Z"/><path class="pen" d="m108 40 17-9 4 3-17 10Z"/>
+          <use href="#pottedPlant" transform="translate(8 45)"/>
           <circle class="room-dot" cx="84" cy="106" r="13"/><text class="room-number" x="84" y="110" text-anchor="middle">05</text>
         </g>
         <g id="character" class="room-runner" transform="translate(569 174)" aria-hidden="true">
