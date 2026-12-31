@@ -42,7 +42,7 @@
     .room-label-bg{fill:#f97316;opacity:0;transition:opacity .25s ease}.room-label.active .room-label-bg{opacity:1}.room-label-text{font:700 10px "DM Sans",sans-serif;letter-spacing:2px;fill:#9d8870;opacity:.8;transition:fill .25s ease,opacity .25s ease}.isometric-world.has-active-room .room-label:not(.active) .room-label-text{opacity:.42}.room-label.active .room-label-text{fill:#fff;opacity:1}
     .plant-shadow{fill:#786b58;opacity:.14}.plant-stem{fill:none;stroke:#74866e;stroke-width:2.5;stroke-linecap:round}.sage-leaf{fill:#8ba88e}.sage-leaf-light{fill:#a3b18a}.plant-pot{fill:#cf9474}.plant-pot-rim{fill:#ead5bd;stroke:#bd8666;stroke-width:.8}.bookshelf-top{fill:#d9c8b0}.bookshelf-side{fill:#b9a58c}.bookshelf-back{fill:#eee4d5;stroke:#aa9172;stroke-width:1}.bookshelf-edge{fill:none;stroke:#aa9172;stroke-width:1.4;stroke-linejoin:round}.bookshelf-shelf{fill:none;stroke:#aa9172;stroke-width:1.7;stroke-linecap:round}.book-spine-cream{fill:#eee3cf}.book-spine-brown{fill:#ba9c7d}.book-spine-gray{fill:#a6aaa2}.book-spine-orange{fill:#d98a57}
     body.dark .plant-shadow{fill:#000;opacity:.22}body.dark .plant-stem{stroke:#8da284}body.dark .sage-leaf{fill:#718c74}body.dark .sage-leaf-light{fill:#8c9b70}body.dark .plant-pot{fill:#a86f55}body.dark .plant-pot-rim{fill:#c3a78a;stroke:#9e7058}body.dark .bookshelf-top{fill:#b19d80}body.dark .bookshelf-side{fill:#8e7a61}body.dark .bookshelf-back{fill:#d0c0a9;stroke:#87745e}body.dark .bookshelf-edge,body.dark .bookshelf-shelf{stroke:#87745e}
-    .room-runner{transform-box:view-box;transform-origin:0 0;transition:transform .7s cubic-bezier(.22,1,.36,1);filter:drop-shadow(0 7px 5px rgba(81,49,20,.13));pointer-events:none}.runner-sprite{transform-box:view-box}.room-runner .runner-leg{fill:none;stroke:#46372d;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;transform-box:fill-box;transform-origin:top center}.room-runner.is-walking .runner-sprite{animation:runner-bob .28s ease-in-out infinite alternate}.room-runner.is-walking .leg-left{animation:leg-left .28s ease-in-out infinite alternate}.room-runner.is-walking .leg-right{animation:leg-right .28s ease-in-out infinite alternate-reverse}@keyframes runner-bob{to{translate:0 -3px}}@keyframes leg-left{to{rotate:18deg}}@keyframes leg-right{to{rotate:-18deg}}
+    .room-runner{transform-box:view-box;transform-origin:0 0;filter:drop-shadow(0 7px 5px rgba(81,49,20,.13));pointer-events:none}.runner-sprite{transform-box:view-box}.room-runner .runner-leg{fill:none;stroke:#46372d;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;transform-box:fill-box;transform-origin:top center}.room-runner.is-walking .runner-sprite{animation:runner-bob .28s ease-in-out infinite alternate}.room-runner.is-walking .leg-left{animation:leg-left .28s ease-in-out infinite alternate}.room-runner.is-walking .leg-right{animation:leg-right .28s ease-in-out infinite alternate-reverse}@keyframes runner-bob{to{translate:0 -3px}}@keyframes leg-left{to{rotate:18deg}}@keyframes leg-right{to{rotate:-18deg}}
     .mobile-nav{position:fixed;z-index:46;left:50%;bottom:16px;transform:translateX(-50%);width:min(980px,calc(100% - 56px));height:69px;padding:8px 14px 5px;display:flex;align-items:center;justify-content:space-around;gap:5px;border:1px solid rgba(238,233,225,.92);border-radius:999px;background:rgba(255,255,255,.94);box-shadow:0 15px 40px rgba(57,43,24,.13);backdrop-filter:blur(18px)}.dark .mobile-nav{background:rgba(34,33,30,.96);border-color:var(--line)}.step-track{position:absolute;top:-1px;left:7%;right:7%;height:3px;border-radius:0 0 4px 4px;background:var(--line);overflow:hidden}.step-track span{display:block;height:100%;width:0;background:var(--blue);border-radius:inherit;transition:width .65s cubic-bezier(.2,.72,.2,1)}.mobile-nav button{position:relative;z-index:1;flex:1;height:100%;display:flex;align-items:center;justify-content:center;gap:7px;border:0;border-radius:999px;background:transparent;color:var(--muted);font-size:11px;white-space:nowrap;transition:background .2s,color .2s}.mobile-nav button:hover{background:var(--surface2);color:var(--text)}.mobile-nav button.active{color:var(--blue);font-weight:700}.step-number{font:700 10px Manrope,sans-serif;color:#b1a99e}.mobile-nav button.active .step-number{color:var(--blue)}.step-label{font-weight:600}
     @media(max-width:1000px){.content{left:24px;width:min(640px,62vw);padding:24px}.map-canvas{width:82vw;right:-7vw}.topbar{width:calc(100% - 34px);padding-left:19px}.topbar-context{margin-left:18px}.date-pill{display:none!important}}
     @media(max-width:720px){body{overflow:hidden}.topbar{top:9px;width:calc(100% - 20px);height:57px;padding:0 8px 0 15px;gap:8px}.wordmark{font-size:19px}.menu-toggle{display:grid;flex:none;width:33px;height:33px}.topbar-context{margin-left:2px;min-width:0;flex:1}.topbar-context .eyebrow{display:none}.page-title{font-size:11px;max-width:100px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.top-actions{gap:4px}.utility-link{display:none}.top-actions .icon-btn{width:31px;height:31px}.btn.export-pill{font-size:9px;padding:9px 11px}.btn.export-pill::after{content:none}.content{left:12px;right:12px;top:156px;bottom:99px;width:auto;padding:21px 17px 26px;border-radius:21px;max-height:none}.isometric-world{background:radial-gradient(ellipse at 75% 21%,rgba(255,255,255,.8),transparent 58%)}.map-canvas{top:51px;right:-220px;width:690px;height:340px;transform:translate(var(--camera-pan,0px),0);opacity:.88}.mobile-nav{bottom:9px;width:calc(100% - 18px);height:70px;padding:8px 5px 4px;gap:0}.mobile-nav button{flex-direction:column;gap:3px;padding:4px 1px;font-size:9px}.step-number{font-size:9px}.step-label{font-size:9px}.section-heading h2{font-size:17px}.section-heading p{max-width:38ch}.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.overview-grid{grid-template-columns:1fr}.form-grid,.form-grid.two,.form-grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}.calc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.notes-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.toast-area{bottom:88px}}
@@ -406,7 +406,7 @@
     const urgency = (date) => { const d=taskDelta(date);if(d<2)return {cls:"red",label:d<0?`${Math.abs(d)} hari terlambat`:d===0?"Hari ini":"1 hari lagi"};if(d<=5)return {cls:"amber",label:`${d} hari lagi`};return {cls:"green",label:`${d} hari lagi`}; };
     const chapterProgress = (chapter) => ({ "Belum Mulai":0,"Draf":40,"Revisi":70,"Selesai":100 }[chapter.status]||0);
     const tradePL = (t) => ((Number(t.sell)-Number(t.buy))*Number(t.lots)*100)-Number(t.fee||0);
-    let runnerTimer,currentPage="home";
+    let currentPage="home";
     const cameraZoom={home:1.04,dashboard:1.15,watchlist:1.23,trades:1.23,progress:1.22,tasks:1.23,notes:1.24,settings:1.12};
     const focusCamera=(point,zoom)=>{
       const world=document.getElementById("worldScene"),map=document.querySelector(".map-canvas");
@@ -426,6 +426,64 @@
       world.style.setProperty("--camera-pan",`${targetX-pointX}px`);
       world.style.setProperty("--camera-y",`${targetY-pointY}px`);
     };
+    const runner=document.getElementById("character");
+    const routePath=document.querySelector(".route-line");
+    const routeLength=routePath.getTotalLength();
+    let runnerFrame=0,runnerX=ROOM_POINTS.dashboard.x,runnerY=ROOM_POINTS.dashboard.y;
+    const nearestRouteLength=(point)=>{
+      const samples=Math.ceil(routeLength/2);
+      let nearest=0,nearestDistance=Infinity;
+      for(let i=0;i<=samples;i++){
+        const length=routeLength*i/samples,position=routePath.getPointAtLength(length);
+        const distance=(position.x-point.x)**2+(position.y-point.y)**2;
+        if(distance<nearestDistance){nearestDistance=distance;nearest=length}
+      }
+      return nearest;
+    };
+    const moveRunner=(target)=>{
+      if(runnerFrame){cancelAnimationFrame(runnerFrame);runnerFrame=0}
+      const start={x:runnerX,y:runnerY};
+      const startLength=nearestRouteLength(start),endLength=nearestRouteLength(target);
+      const startOnRoute=routePath.getPointAtLength(startLength),endOnRoute=routePath.getPointAtLength(endLength);
+      const lineLength=(a,b)=>Math.hypot(b.x-a.x,b.y-a.y);
+      const legs=[
+        {type:"line",start,end:startOnRoute,length:lineLength(start,startOnRoute)},
+        {type:"route",startLength,endLength,length:Math.abs(endLength-startLength)},
+        {type:"line",start:endOnRoute,end:target,length:lineLength(endOnRoute,target)}
+      ].filter(leg=>leg.length>.1);
+      const totalLength=legs.reduce((total,leg)=>total+leg.length,0);
+      if(!totalLength){
+        runner.setAttribute("transform",`translate(${target.x} ${target.y})`);
+        runner.classList.remove("is-walking");
+        runnerX=target.x;runnerY=target.y;
+        return;
+      }
+      runner.classList.add("is-walking");
+      const duration=Math.max(300,totalLength/220*1000);
+      let startedAt;
+      const animate=(timestamp)=>{
+        if(startedAt===undefined)startedAt=timestamp;
+        let traveled=Math.min(totalLength,(timestamp-startedAt)/duration*totalLength);
+        let activeLeg=legs[legs.length-1];
+        for(const leg of legs){
+          if(traveled<=leg.length){activeLeg=leg;break}
+          traveled-=leg.length;
+        }
+        const progress=activeLeg.length?traveled/activeLeg.length:1;
+        const position=activeLeg.type==="route"
+          ?routePath.getPointAtLength(activeLeg.startLength+(activeLeg.endLength-activeLeg.startLength)*progress)
+          :{x:activeLeg.start.x+(activeLeg.end.x-activeLeg.start.x)*progress,y:activeLeg.start.y+(activeLeg.end.y-activeLeg.start.y)*progress};
+        runnerX=position.x;runnerY=position.y;
+        runner.setAttribute("transform",`translate(${runnerX} ${runnerY})`);
+        if(timestamp-startedAt<duration)runnerFrame=requestAnimationFrame(animate);
+        else{
+          runnerFrame=0;runnerX=target.x;runnerY=target.y;
+          runner.setAttribute("transform",`translate(${runnerX} ${runnerY})`);
+          runner.classList.remove("is-walking");
+        }
+      };
+      runnerFrame=requestAnimationFrame(animate);
+    };
     const showPage = (page) => {
       currentPage=page;
       document.querySelectorAll(".section").forEach(s=>s.classList.toggle("active",s.id==="page-"+page));
@@ -436,17 +494,14 @@
       const step=stepByPage[page];
       document.querySelectorAll("#mobileNav [data-step]").forEach(b=>b.classList.toggle("active",step!==undefined&&Number(b.dataset.step)===step));
       document.getElementById("stepProgress").style.width=step===undefined?"0%":`${step*20}%`;
-      const runner=document.getElementById("character");
       const point=ROOM_POINTS[page]||ROOM_POINTS.dashboard;
-      runner.style.transform=`translate(${point.x}px,${point.y}px)`;
-      runner.classList.add("is-walking");
+      moveRunner(point);
       focusCamera(point,cameraZoom[page]||1.15);
       const world=document.getElementById("worldScene");
       const activeRoom={dashboard:"dashboard",watchlist:"trades",trades:"trades",progress:"progress",tasks:"tasks",notes:"notes",settings:"dashboard"}[page]||"";
       world.classList.toggle("has-active-room",!!activeRoom);
       document.querySelectorAll(".room[data-room]").forEach(room=>room.classList.toggle("active",room.dataset.room===activeRoom));
       document.querySelectorAll(".room-label[data-room-label]").forEach(label=>label.classList.toggle("active",label.dataset.roomLabel===activeRoom));
-      clearTimeout(runnerTimer);runnerTimer=setTimeout(()=>runner.classList.remove("is-walking"),1150);
       document.getElementById("sidebar").classList.remove("open");document.getElementById("sidebarOverlay").classList.remove("show");
       document.querySelector(".content").scrollTo({top:0,behavior:"smooth"});
       window.scrollTo({top:0,behavior:"smooth"});
