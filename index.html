@@ -389,6 +389,40 @@
       document.querySelector(".content").scrollTo({top:0,behavior:"smooth"});
       window.scrollTo({top:0,behavior:"smooth"});
     };
+    const parallaxWorld=document.getElementById("worldScene");
+    const coarsePointer=window.matchMedia("(pointer: coarse)");
+    const reducedMotion=window.matchMedia("(prefers-reduced-motion: reduce)");
+    let parallaxFrame=0,parallaxX=0,parallaxY=0,targetParallaxX=0,targetParallaxY=0;
+    const canUseParallax=()=>window.innerWidth>=768&&!coarsePointer.matches&&!reducedMotion.matches;
+    const animateParallax=()=>{
+      parallaxFrame=0;
+      parallaxX+=(targetParallaxX-parallaxX)*.12;
+      parallaxY+=(targetParallaxY-parallaxY)*.12;
+      if(Math.abs(targetParallaxX-parallaxX)<.08&&Math.abs(targetParallaxY-parallaxY)<.08){
+        parallaxX=targetParallaxX;parallaxY=targetParallaxY;
+        parallaxWorld.style.transform=`translate3d(${parallaxX}px,${parallaxY}px,0)`;
+        parallaxWorld.style.willChange="auto";
+        return;
+      }
+      parallaxWorld.style.transform=`translate3d(${parallaxX}px,${parallaxY}px,0)`;
+      parallaxFrame=requestAnimationFrame(animateParallax);
+    };
+    const scheduleParallax=()=>{
+      if(!parallaxFrame){parallaxWorld.style.willChange="transform";parallaxFrame=requestAnimationFrame(animateParallax);}
+    };
+    const resetParallax=()=>{
+      targetParallaxX=0;targetParallaxY=0;
+      if(Math.abs(parallaxX)>.08||Math.abs(parallaxY)>.08)scheduleParallax();
+    };
+    window.addEventListener("mousemove",event=>{
+      if(!canUseParallax())return;
+      targetParallaxX=(.5-event.clientX/window.innerWidth)*36;
+      targetParallaxY=(.5-event.clientY/window.innerHeight)*36;
+      scheduleParallax();
+    },{passive:true});
+    window.addEventListener("mouseleave",resetParallax);
+    window.addEventListener("blur",resetParallax);
+    window.addEventListener("resize",resetParallax);
     const renderHome = () => {
       const done=data.chapters.filter(c=>c.status==="Selesai").length;
       const progress=data.chapters.length?Math.round(data.chapters.reduce((sum,c)=>sum+chapterProgress(c),0)/data.chapters.length):0;
